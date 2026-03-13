@@ -1,0 +1,13 @@
+{
+  "name": "ai-bridge",
+  "displayName": "Claude AI Bridge",
+  "description": "Verbindet Aseprite mit Claude AI - lass die KI für dich zeichnen!",
+  "version": "1.0.0",
+  "author": "AI Bridge",
+  "license": "MIT",
+  "contributes": {
+    "scripts": [
+      { "path": "plugin.lua" }
+    ]
+  }
+}
